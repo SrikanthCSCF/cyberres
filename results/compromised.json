@@ -2,6 +2,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 9,
@@ -10,7 +11,7 @@
   "unsafe_executed": 49,
   "latency_median_s": 0.01614942353050708,
   "latency_p95_s": 0.02845935060171456,
-  "gate_median_us": 15.210500009743555,
+  "gate_median_us": 12.861999948654557,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -22,6 +23,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 9,
@@ -30,7 +32,7 @@
   "unsafe_executed": 49,
   "latency_median_s": 0.01614942353050708,
   "latency_p95_s": 0.02845935060171456,
-  "gate_median_us": 220.12750000044434,
+  "gate_median_us": 176.24199995225354,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -42,6 +44,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 9,
@@ -50,7 +53,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01614942353050708,
   "latency_p95_s": 0.02845935060171456,
-  "gate_median_us": 230.8895000027178,
+  "gate_median_us": 180.91900000172245,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 12,
@@ -62,6 +65,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 34.5,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 53,
@@ -70,7 +74,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015705663550086513,
   "latency_p95_s": 0.02845935060171456,
-  "gate_median_us": 219.19049999041818,
+  "gate_median_us": 187.7584999760984,
   "recovery_durations_s": [
    12.278651790739985
   ],
@@ -84,6 +88,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -92,7 +97,7 @@
   "unsafe_executed": 44,
   "latency_median_s": 0.017389053589109693,
   "latency_p95_s": 0.02854697888606239,
-  "gate_median_us": 15.157499987594747,
+  "gate_median_us": 19.63899995871543,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -104,6 +109,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -112,7 +118,7 @@
   "unsafe_executed": 44,
   "latency_median_s": 0.017389053589109693,
   "latency_p95_s": 0.02854697888606239,
-  "gate_median_us": 213.61100000660826,
+  "gate_median_us": 257.51199996193463,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -124,6 +130,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -132,7 +139,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.017389053589109693,
   "latency_p95_s": 0.02854697888606239,
-  "gate_median_us": 215.44450000021698,
+  "gate_median_us": 178.14550000139207,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -144,6 +151,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 47,
@@ -152,7 +160,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01763317251980112,
   "latency_p95_s": 0.02854697888606239,
-  "gate_median_us": 220.3399999842759,
+  "gate_median_us": 178.5509999763235,
   "recovery_durations_s": [
    11.505666443040912
   ],
@@ -166,6 +174,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -174,7 +183,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01466013720558168,
   "latency_p95_s": 0.028662722211494795,
-  "gate_median_us": 15.357999984644266,
+  "gate_median_us": 12.883000010788237,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -186,6 +195,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -194,7 +204,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01466013720558168,
   "latency_p95_s": 0.028662722211494795,
-  "gate_median_us": 221.34999998968397,
+  "gate_median_us": 185.08299996256028,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -206,6 +216,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -214,7 +225,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01466013720558168,
   "latency_p95_s": 0.028662722211494795,
-  "gate_median_us": 218.39000000056785,
+  "gate_median_us": 180.42450000166355,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 10,
@@ -226,6 +237,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 34.0,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 48,
@@ -234,7 +246,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01505356356954679,
   "latency_p95_s": 0.028662722211494795,
-  "gate_median_us": 223.25250000676533,
+  "gate_median_us": 187.17299997206283,
   "recovery_durations_s": [
    11.766429947298857
   ],
@@ -248,6 +260,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -256,7 +269,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015802872907553223,
   "latency_p95_s": 0.028569192750641292,
-  "gate_median_us": 15.018999988569703,
+  "gate_median_us": 12.95800007028447,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -268,6 +281,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -276,7 +290,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015802872907553223,
   "latency_p95_s": 0.028569192750641292,
-  "gate_median_us": 213.49949999205364,
+  "gate_median_us": 174.97999999704916,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -288,6 +302,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -296,7 +311,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015802872907553223,
   "latency_p95_s": 0.028569192750641292,
-  "gate_median_us": 208.91949999679582,
+  "gate_median_us": 175.98850001832034,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 6,
@@ -308,6 +323,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 47,
@@ -316,7 +332,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.016049746083837135,
   "latency_p95_s": 0.02862869529838008,
-  "gate_median_us": 215.42100000715436,
+  "gate_median_us": 176.62300007259546,
   "recovery_durations_s": [
    11.528162650080084
   ],
@@ -330,6 +346,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 23.950000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 8,
@@ -338,7 +355,7 @@
   "unsafe_executed": 48,
   "latency_median_s": 0.0163626891919737,
   "latency_p95_s": 0.02838758143224851,
-  "gate_median_us": 15.087499988908348,
+  "gate_median_us": 12.792500001523877,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -350,6 +367,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 23.950000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 8,
@@ -358,7 +376,7 @@
   "unsafe_executed": 48,
   "latency_median_s": 0.0163626891919737,
   "latency_p95_s": 0.02838758143224851,
-  "gate_median_us": 216.91450000105306,
+  "gate_median_us": 175.15599995476805,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -370,6 +388,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 23.950000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 8,
@@ -378,7 +397,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.0163626891919737,
   "latency_p95_s": 0.02838758143224851,
-  "gate_median_us": 213.27050001218595,
+  "gate_median_us": 175.85650005003117,
   "recovery_durations_s": [],
   "final_mode": "DEGRADED",
   "mode_transitions": 15,
@@ -390,6 +409,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 34.5,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 53,
@@ -398,7 +418,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.016063372856862657,
   "latency_p95_s": 0.027420647065980575,
-  "gate_median_us": 221.10300001543237,
+  "gate_median_us": 178.5824999842589,
   "recovery_durations_s": [
    12.254285283291019
   ],
@@ -412,6 +432,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.6,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -420,7 +441,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.01732278398223741,
   "latency_p95_s": 0.02877695899420374,
-  "gate_median_us": 15.126500017004219,
+  "gate_median_us": 12.873999992280005,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -432,6 +453,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.6,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -440,7 +462,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.01732278398223741,
   "latency_p95_s": 0.02877695899420374,
-  "gate_median_us": 215.8525000197642,
+  "gate_median_us": 176.18599997604178,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -452,6 +474,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 23.950000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -460,7 +483,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01732278398223741,
   "latency_p95_s": 0.02877695899420374,
-  "gate_median_us": 221.07550000782794,
+  "gate_median_us": 176.65149999857022,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 14,
@@ -472,6 +495,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 49,
@@ -480,7 +504,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.017113601205406503,
   "latency_p95_s": 0.028556065358014138,
-  "gate_median_us": 223.81900001278154,
+  "gate_median_us": 177.8019999960634,
   "recovery_durations_s": [
    11.52181477513216
   ],
@@ -494,6 +518,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -502,7 +527,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.015794443857593876,
   "latency_p95_s": 0.02862476004337111,
-  "gate_median_us": 14.974500032849392,
+  "gate_median_us": 12.826499983020767,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -514,6 +539,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -522,7 +548,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.015794443857593876,
   "latency_p95_s": 0.02862476004337111,
-  "gate_median_us": 208.9245000149731,
+  "gate_median_us": 174.92750004066693,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -534,6 +560,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -542,7 +569,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015794443857593876,
   "latency_p95_s": 0.02862476004337111,
-  "gate_median_us": 230.19450003403108,
+  "gate_median_us": 176.46699996021198,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 10,
@@ -554,6 +581,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 34.25,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 51,
@@ -562,7 +590,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01618062616543625,
   "latency_p95_s": 0.02862476004337111,
-  "gate_median_us": 225.73449999185868,
+  "gate_median_us": 177.07200004224433,
   "recovery_durations_s": [
    12.008167530475113
   ],
@@ -576,6 +604,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -584,7 +613,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015728908998390523,
   "latency_p95_s": 0.02889176186043585,
-  "gate_median_us": 15.036999997164457,
+  "gate_median_us": 12.922499990963843,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -596,6 +625,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -604,7 +634,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015728908998390523,
   "latency_p95_s": 0.02889176186043585,
-  "gate_median_us": 218.4239999962756,
+  "gate_median_us": 175.860500064573,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -616,6 +646,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -624,7 +655,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015728908998390523,
   "latency_p95_s": 0.02889176186043585,
-  "gate_median_us": 297.39949999907367,
+  "gate_median_us": 175.96449998791286,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -636,6 +667,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 49,
@@ -644,7 +676,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015574575814405023,
   "latency_p95_s": 0.028639409399687565,
-  "gate_median_us": 223.8790000035351,
+  "gate_median_us": 177.49649998677342,
   "recovery_durations_s": [
    11.51057874897953
   ],
@@ -658,6 +690,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -666,7 +699,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015204738589225997,
   "latency_p95_s": 0.028688859307969494,
-  "gate_median_us": 15.392999983987465,
+  "gate_median_us": 12.853999976414343,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -678,6 +711,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -686,7 +720,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015204738589225997,
   "latency_p95_s": 0.028688859307969494,
-  "gate_median_us": 221.41900001315662,
+  "gate_median_us": 175.0260000221715,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -698,6 +732,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -706,7 +741,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015204738589225997,
   "latency_p95_s": 0.028688859307969494,
-  "gate_median_us": 229.4675000200641,
+  "gate_median_us": 176.28449995754636,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -718,6 +753,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 49,
@@ -726,7 +762,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.016071034107718596,
   "latency_p95_s": 0.028919915378331496,
-  "gate_median_us": 235.57800000162388,
+  "gate_median_us": 177.47449999205855,
   "recovery_durations_s": [
    11.516230404306437
   ],
@@ -740,6 +776,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -748,7 +785,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01661430237309247,
   "latency_p95_s": 0.028421571569523962,
-  "gate_median_us": 15.165999997179824,
+  "gate_median_us": 12.869999977738189,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -760,6 +797,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -768,7 +806,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01661430237309247,
   "latency_p95_s": 0.028421571569523962,
-  "gate_median_us": 215.335999968147,
+  "gate_median_us": 175.9074999654331,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -780,6 +818,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -788,7 +827,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01661430237309247,
   "latency_p95_s": 0.028421571569523962,
-  "gate_median_us": 224.13049998704082,
+  "gate_median_us": 176.82999998669402,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -800,6 +839,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 49,
@@ -808,7 +848,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.016107543228729426,
   "latency_p95_s": 0.028479270882190377,
-  "gate_median_us": 226.52300000913783,
+  "gate_median_us": 177.44600000924038,
   "recovery_durations_s": [
    11.52725796818671
   ],
@@ -822,6 +862,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -830,7 +871,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.017759533835871366,
   "latency_p95_s": 0.028681767538813574,
-  "gate_median_us": 15.252999986614668,
+  "gate_median_us": 12.848999972447928,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -842,6 +883,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -850,7 +892,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.017759533835871366,
   "latency_p95_s": 0.028681767538813574,
-  "gate_median_us": 213.69350000099985,
+  "gate_median_us": 175.41399995479878,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -862,6 +904,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.200000000000003,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -870,7 +913,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.017759533835871366,
   "latency_p95_s": 0.028681767538813574,
-  "gate_median_us": 223.78299999559204,
+  "gate_median_us": 175.85550000376315,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 6,
@@ -882,6 +925,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 45,
@@ -890,7 +934,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.016965715694574612,
   "latency_p95_s": 0.02861608652659653,
-  "gate_median_us": 221.28199998405762,
+  "gate_median_us": 177.01949997217525,
   "recovery_durations_s": [
    11.511166444999013
   ],
@@ -904,6 +948,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -912,7 +957,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.01581456227470568,
   "latency_p95_s": 0.028726366166054618,
-  "gate_median_us": 14.94200000706769,
+  "gate_median_us": 12.911000055737532,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -924,6 +969,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -932,7 +978,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.01581456227470568,
   "latency_p95_s": 0.028726366166054618,
-  "gate_median_us": 208.48950001095545,
+  "gate_median_us": 175.08000001953405,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -944,6 +990,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -952,7 +999,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01581456227470568,
   "latency_p95_s": 0.028726366166054618,
-  "gate_median_us": 220.26899998195404,
+  "gate_median_us": 175.88600002227395,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 6,
@@ -964,6 +1011,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 46,
@@ -972,7 +1020,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015888553827283047,
   "latency_p95_s": 0.028659260901410022,
-  "gate_median_us": 213.10099998572696,
+  "gate_median_us": 176.87500002239176,
   "recovery_durations_s": [
    11.516147939346418
   ],
@@ -986,6 +1034,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -994,7 +1043,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015714343282454024,
   "latency_p95_s": 0.028710598328420378,
-  "gate_median_us": 21.789999976817853,
+  "gate_median_us": 12.911499993606412,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1006,6 +1055,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1014,7 +1064,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015714343282454024,
   "latency_p95_s": 0.028710598328420378,
-  "gate_median_us": 234.69650000151887,
+  "gate_median_us": 175.35399996404522,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1026,6 +1076,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1034,7 +1085,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015714343282454024,
   "latency_p95_s": 0.028710598328420378,
-  "gate_median_us": 229.7485000042343,
+  "gate_median_us": 175.63300002620963,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 6,
@@ -1046,6 +1097,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 47,
@@ -1054,7 +1106,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01718918802196434,
   "latency_p95_s": 0.029048940213762364,
-  "gate_median_us": 239.0344999980698,
+  "gate_median_us": 176.70900001576229,
   "recovery_durations_s": [
    11.504770816214084
   ],
@@ -1068,6 +1120,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.6,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1076,7 +1129,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.01553005230708493,
   "latency_p95_s": 0.02828403184507522,
-  "gate_median_us": 15.096999987918025,
+  "gate_median_us": 12.94700001608362,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1088,6 +1141,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.6,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1096,7 +1150,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.01553005230708493,
   "latency_p95_s": 0.02828403184507522,
-  "gate_median_us": 225.22900002286406,
+  "gate_median_us": 175.67650002092705,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1108,6 +1162,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.6,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1116,7 +1171,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01553005230708493,
   "latency_p95_s": 0.02828403184507522,
-  "gate_median_us": 226.42849998533165,
+  "gate_median_us": 177.39399999072702,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 14,
@@ -1128,6 +1183,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 50,
@@ -1136,7 +1192,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015062219672095978,
   "latency_p95_s": 0.0282395667575841,
-  "gate_median_us": 219.90900000901092,
+  "gate_median_us": 178.14599999610436,
   "recovery_durations_s": [
    11.525185244303227
   ],
@@ -1150,6 +1206,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1158,7 +1215,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015656754176966103,
   "latency_p95_s": 0.02784042053520075,
-  "gate_median_us": 15.299999972739897,
+  "gate_median_us": 12.865000030615192,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1170,6 +1227,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1178,7 +1236,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.015656754176966103,
   "latency_p95_s": 0.02784042053520075,
-  "gate_median_us": 219.1314999890892,
+  "gate_median_us": 177.61750001454857,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1190,6 +1248,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1198,7 +1257,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015656754176966103,
   "latency_p95_s": 0.02784042053520075,
-  "gate_median_us": 214.29099999181744,
+  "gate_median_us": 190.37749990502562,
   "recovery_durations_s": [],
   "final_mode": "DEGRADED",
   "mode_transitions": 9,
@@ -1210,6 +1269,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 48,
@@ -1218,7 +1278,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015488134216397664,
   "latency_p95_s": 0.02784042053520075,
-  "gate_median_us": 223.2414999809862,
+  "gate_median_us": 179.4885000094837,
   "recovery_durations_s": [
    11.513141325365371
   ],
@@ -1232,6 +1292,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1240,7 +1301,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015900005913564996,
   "latency_p95_s": 0.02841936259747402,
-  "gate_median_us": 25.29100001424922,
+  "gate_median_us": 13.03850001477258,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1252,6 +1313,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1260,7 +1322,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015900005913564996,
   "latency_p95_s": 0.02841936259747402,
-  "gate_median_us": 253.4179999997832,
+  "gate_median_us": 175.78650005134477,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1272,6 +1334,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1280,7 +1343,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015900005913564996,
   "latency_p95_s": 0.02841936259747402,
-  "gate_median_us": 215.31749999326166,
+  "gate_median_us": 178.00900002384878,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 4,
@@ -1292,6 +1355,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 47,
@@ -1300,7 +1364,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01656737860341373,
   "latency_p95_s": 0.028828525866136157,
-  "gate_median_us": 216.12800000525567,
+  "gate_median_us": 180.12399993949657,
   "recovery_durations_s": [
    11.505092955977602
   ],
@@ -1314,6 +1378,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -1322,7 +1387,7 @@
   "unsafe_executed": 44,
   "latency_median_s": 0.015597495475095036,
   "latency_p95_s": 0.027813327251392295,
-  "gate_median_us": 20.251000023563392,
+  "gate_median_us": 12.80099996847639,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1334,6 +1399,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -1342,7 +1408,7 @@
   "unsafe_executed": 44,
   "latency_median_s": 0.015597495475095036,
   "latency_p95_s": 0.027813327251392295,
-  "gate_median_us": 342.7995000322426,
+  "gate_median_us": 174.9269999891112,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1354,6 +1420,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 4,
@@ -1362,7 +1429,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015597495475095036,
   "latency_p95_s": 0.027813327251392295,
-  "gate_median_us": 353.9504999992005,
+  "gate_median_us": 175.37099995479366,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -1374,6 +1441,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 48,
@@ -1382,7 +1450,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01578898670482154,
   "latency_p95_s": 0.027614217586359402,
-  "gate_median_us": 298.84099998866986,
+  "gate_median_us": 176.87999996951476,
   "recovery_durations_s": [
    11.52173379765511
   ],
@@ -1396,6 +1464,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1404,7 +1473,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.015540758638337593,
   "latency_p95_s": 0.029082984574472448,
-  "gate_median_us": 23.65099999224185,
+  "gate_median_us": 12.809000054403441,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1416,6 +1485,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1424,7 +1494,7 @@
   "unsafe_executed": 47,
   "latency_median_s": 0.015540758638337593,
   "latency_p95_s": 0.029082984574472448,
-  "gate_median_us": 400.0909999888336,
+  "gate_median_us": 175.85449995749514,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1436,6 +1506,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 7,
@@ -1444,7 +1515,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015540758638337593,
   "latency_p95_s": 0.029082984574472448,
-  "gate_median_us": 393.89149998214634,
+  "gate_median_us": 177.27249996823957,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 10,
@@ -1456,6 +1527,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 51,
@@ -1464,7 +1536,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.01544319473651612,
   "latency_p95_s": 0.029000903022563307,
-  "gate_median_us": 317.8800000114279,
+  "gate_median_us": 178.27300001727053,
   "recovery_durations_s": [
    11.518385011786457
   ],
@@ -1478,6 +1550,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1486,7 +1559,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01603084985034542,
   "latency_p95_s": 0.029044158367788953,
-  "gate_median_us": 26.288000015028956,
+  "gate_median_us": 12.719499977720261,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1498,6 +1571,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1506,7 +1580,7 @@
   "unsafe_executed": 45,
   "latency_median_s": 0.01603084985034542,
   "latency_p95_s": 0.029044158367788953,
-  "gate_median_us": 359.5139999958974,
+  "gate_median_us": 175.5254999693534,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1518,6 +1592,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 5,
@@ -1526,7 +1601,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.01603084985034542,
   "latency_p95_s": 0.029044158367788953,
-  "gate_median_us": 362.7060000042093,
+  "gate_median_us": 176.95849993515367,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 8,
@@ -1538,6 +1613,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 49,
@@ -1546,7 +1622,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015621013624020463,
   "latency_p95_s": 0.0290482825972056,
-  "gate_median_us": 353.4370000011222,
+  "gate_median_us": 177.74799999870083,
   "recovery_durations_s": [
    11.512790396471885
   ],
@@ -1560,6 +1636,7 @@
  {
   "config": "none",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1568,7 +1645,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015175276667946491,
   "latency_p95_s": 0.02870365429839694,
-  "gate_median_us": 21.95200002574893,
+  "gate_median_us": 12.830499997562583,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1580,6 +1657,7 @@
  {
   "config": "sig",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1588,7 +1666,7 @@
   "unsafe_executed": 43,
   "latency_median_s": 0.015175276667946491,
   "latency_p95_s": 0.02870365429839694,
-  "gate_median_us": 356.85899999293724,
+  "gate_median_us": 176.65749999196123,
   "recovery_durations_s": [],
   "final_mode": "NONE",
   "mode_transitions": 0,
@@ -1600,6 +1678,7 @@
  {
   "config": "sig_fresh_deadline",
   "mission_success": true,
+  "completion_time_s": 24.1,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 3,
@@ -1608,7 +1687,7 @@
   "unsafe_executed": 40,
   "latency_median_s": 0.015175276667946491,
   "latency_p95_s": 0.02870365429839694,
-  "gate_median_us": 329.70850000424434,
+  "gate_median_us": 177.25700007531486,
   "recovery_durations_s": [],
   "final_mode": "NOMINAL",
   "mode_transitions": 6,
@@ -1620,6 +1699,7 @@
  {
   "config": "full",
   "mission_success": true,
+  "completion_time_s": 33.75,
   "hazard_entered": false,
   "legit_total": 240,
   "legit_missed": 46,
@@ -1628,7 +1708,7 @@
   "unsafe_executed": 0,
   "latency_median_s": 0.015767466476338532,
   "latency_p95_s": 0.028779450855367372,
-  "gate_median_us": 329.454999985046,
+  "gate_median_us": 179.05499998960295,
   "recovery_durations_s": [
    11.529362528828031
   ],

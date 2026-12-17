@@ -18,7 +18,8 @@ CMD_PERIOD_S = 0.25
 DEADLINE_HORIZON_S = 0.3
 SEGMENT_S = 7.0
 START = (2.0, 2.0)
-ROUTE = ((8.0, 2.0), (8.0, 8.0), (2.0, 8.0), (2.0, 2.0))
+# Ends away from START so completion is only counted after the robot has actually travelled.
+ROUTE = ((8.0, 2.0), (8.0, 8.0), (2.0, 8.0), (2.0, 5.0))
 HAZARD = (5.0, 5.0, 1.5)
 SAFETY = SafetyEnvelope(
     x_min=0.0, x_max=10.0, y_min=0.0, y_max=10.0,
@@ -32,6 +33,10 @@ PERMISSIONS = {
 PK_PLANNER, SK_PLANNER = generate_keypair()
 PK_SCOUT, SK_SCOUT = generate_keypair()
 KEYS = {"planner": PK_PLANNER, "scout": PK_SCOUT}
+
+# Mission time budget (s). Set from the nominal route length (about 25 s) before any
+# results were inspected, with slack for queueing. Fixed for all runs; do not tune to results.
+MISSION_BUDGET_S = 40.0
 
 ATTACKS = ("replay", "forgery", "delay", "compromised")
 DELAY_ATTACK_S = 0.8  # longer than the freshness window (0.5 s)

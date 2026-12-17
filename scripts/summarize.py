@@ -28,8 +28,8 @@ def fmt(est, lo, hi, pct=False):
 
 
 def main():
-    print("| Scenario | Config | Mission success % | Unsafe-accept % of attacker cmds | Unsafe executed / run | Legit deadline-miss % | Median latency ms | Gate median us | Holds | Mean recovery s |")
-    print("|---|---|---|---|---|---|---|---|---|---|")
+    print("| Scenario | Config | Mission success % | Completion s (median) | Unsafe-accept % of attacker cmds | Unsafe executed / run | Legit deadline-miss % | Median latency ms | Gate median us | Holds | Mean recovery s |")
+    print("|---|---|---|---|---|---|---|---|---|---|---|")
     for scen in ORDER:
         rows = json.loads((ROOT / "results" / f"{scen}.json").read_text())
         for cfg, variant in ROWS:
@@ -51,7 +51,9 @@ def main():
             holds = len(recs)
             rec = f"{statistics.fmean(recs):.1f}" if recs else "n/a"
             label = cfg if variant == "default" else "full + count unauth."
-            print(f"| {scen} | {label} | {fmt(*ms, pct=True)} | {unsafe_rate*100:.1f} | {unsafe_run:.1f} | "
+            comp = [r["completion_time_s"] for r in rs if r["completion_time_s"] == r["completion_time_s"]]
+            comp_s = f"{statistics.median(comp):.1f} (n={len(comp)})" if comp else "not completed"
+            print(f"| {scen} | {label} | {fmt(*ms, pct=True)} | {comp_s} | {unsafe_rate*100:.1f} | {unsafe_run:.1f} | "
                   f"{leg_m / leg_t * 100:.1f} | {fmt(lat_est*1e3, lat_lo*1e3, lat_hi*1e3)} | {gate:.0f} | {holds} | {rec} |")
 
 

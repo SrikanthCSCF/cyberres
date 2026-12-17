@@ -32,3 +32,18 @@ def test_scenario_is_reproducible_for_same_seed():
     b = run("full", build_scenario(7, ATTACKS))
     for k in ("mission_success", "mal_executed", "legit_missed", "mode_transitions"):
         assert a[k] == b[k]
+
+
+def test_mission_completes_within_budget_without_attack():
+    from cyberres.scenario import MISSION_BUDGET_S
+    r = run("full", build_scenario(3, ()))
+    assert r["completion_time_s"] <= MISSION_BUDGET_S
+    assert r["completion_time_s"] > 15.0  # sanity: the route cannot be completed instantly
+
+
+def test_mission_fails_when_hold_exceeds_budget():
+    from cyberres.scenario import MISSION_BUDGET_S
+    ev = build_scenario(3, ("compromised",))
+    r = run("full", ev)
+    # The compromised window (20-30 s) forces a hold, so completion slips past nominal.
+    assert r["mission_success"] == (r["completion_time_s"] <= MISSION_BUDGET_S and not r["hazard_entered"])

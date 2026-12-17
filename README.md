@@ -39,6 +39,13 @@ Not yet done:
     python scripts/run_matrix.py --scenario all --seeds 20 --sensitivity
     python scripts/summarize.py
 
+## Version history
+
+- `results_v1_no_budget/`: first benchmark, without a time budget and with an ordered route
+  ending at START. Superseded: mission success was uninformative, and the route ending at
+  START made completion time wrong. Kept only for transparency.
+- `results/`: current benchmark (route ends at (2, 5); completion time and budget added).
+
 ## Modelling decisions to review
 
 1. Unauthenticated rejections (bad signature, unknown agent, malformed) do not drive the
@@ -50,8 +57,11 @@ Not yet done:
    any paper.
 3. Replay storms prevent recovery because authenticated replays keep resetting the quiet
    timer. Recovery parameters (quiet_s, reject_threshold) are not yet tuned or swept.
-4. Mission success has no time budget yet, so it saturates at 100% and overstates the
-   system. A time-to-completion metric is needed before reporting.
+4. Mission success now requires every route waypoint to be reached within a fixed budget
+   (MISSION_BUDGET_S = 40 s, set from the nominal route of about 24 s before results were
+   inspected). Waypoint order is not required. Mission success still saturates at 100% for
+   most configurations, so the completion-time column is the more informative measure.
+   Sensitivity to the budget should be reported in the paper.
 5. The safety predicate is shared between the gate and the ground-truth labeller. Compromised
    commands are labelled malicious by construction, so the headline result does not depend on
    this, but it is not an independent check.

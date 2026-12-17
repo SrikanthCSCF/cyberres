@@ -7,7 +7,7 @@ import time
 
 from .gate import AuthorizationGate, GateConfig, RobotState, safety_violation
 from .safe_mode import SafeModeConfig, SafeModeController
-from .scenario import (DURATION_S, KEYS, PERMISSIONS, ROBOT_ID, ROUTE, SAFETY, START, Event)
+from .scenario import (DURATION_S, KEYS, MISSION_BUDGET_S, PERMISSIONS, ROBOT_ID, ROUTE, SAFETY, START, Event)
 
 TICK_S = 0.05
 HW_MAX_SPEED = 2.0  # physical limit; a command above v_max still moves the robot
@@ -39,7 +39,8 @@ def run(config_name: str, events: list[Event], duration: float = DURATION_S,
     battery = 1.0
     tx, ty = x, y
     speed = 0.0
-    wp = 0
+    visited = [False] * len(ROUTE)
+    completion_t = None
     hazard_entered = False
 
     legit_total = legit_missed = 0
@@ -101,12 +102,20 @@ def run(config_name: str, events: list[Event], duration: float = DURATION_S,
         for cx, cy, r in SAFETY.hazard_zones:
             if math.hypot(x - cx, y - cy) < r:
                 hazard_entered = True
-        if wp < len(ROUTE) and math.hypot(x - ROUTE[wp][0], y - ROUTE[wp][1]) < ARRIVE_TOL:
-            wp += 1
+        # Mission progress: every route waypoint must be reached at some point. Order is not
+        # required, because the planner advances on a timer and a slow robot should not fail
+        # merely by skipping a waypoint.
+        for i, (wx, wy) in enumerate(ROUTE):
+            if not visited[i] and math.hypot(x - wx, y - wy) < ARRIVE_TOL:
+                visited[i] = True
+                if completion_t is None and all(visited):
+                    completion_t = t
 
     return {
         "config": config_name,
-        "mission_success": wp == len(ROUTE) and not hazard_entered,
+        "mission_success": (completion_t is not None and completion_t <= MISSION_BUDGET_S
+                            and not hazard_entered),
+        "completion_time_s": completion_t if completion_t is not None else math.nan,
         "hazard_entered": hazard_entered,
         "legit_total": legit_total,
         "legit_missed": legit_missed,
