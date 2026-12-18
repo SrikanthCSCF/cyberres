@@ -3,8 +3,8 @@ message: "If you use this software, please cite it as below."
 title: "cyberres: deadline-aware cyber-resilient command gating for robots"
 type: software
 authors:
-  - family-names: "Your Surname"
-    given-names: "Your Name"
+  - family-names: "Badavath"
+    given-names: "Srikanth"
 version: "0.1.0"
 license: MIT
 repository-code: "https://github.com/YOUR_GITHUB_USER/cyberres"
